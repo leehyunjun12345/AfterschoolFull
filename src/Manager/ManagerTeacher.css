@@ -1,0 +1,212 @@
+/* 전체 레이아웃 */
+.teacher-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  color: white;
+  background-color: #0d1117;
+  font-family: "Pretendard", sans-serif;
+}
+
+/* ---------------- 사이드바 ---------------- */
+.sidebar {
+  width: 220px;
+  background-color: #161b22;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 10px;
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.divider {
+  height: 1px;
+  background-color: #2f363d;
+  margin-bottom: 20px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-item {
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #21262d;
+}
+
+
+/* 하단 프로필 */
+.sidebar-footer {
+  border-top: 1px solid #2f363d;
+  padding-top: 15px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  width: 30px;
+  height: 30px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+}
+
+.admin {
+  font-weight: bold;
+}
+
+.email {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.logout {
+  background: none;
+  color: #ef4444;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* ---------------- 메인 컨텐츠 ---------------- */
+.main-content {
+  flex: 1;
+  padding: 30px 40px;
+  background-color: #0d1117;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.main-header h2 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-main,
+.btn-sub {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.btn-main {
+  background-color: #2f363d;
+  color: white;
+}
+
+.btn-sub {
+  background-color: #2f363d;
+  color: white;
+}
+
+.btn-sub.active {
+  background-color: #2d7df6;
+}
+
+/* ---------------- 검색 영역 ---------------- */
+.search-container {
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.search-label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.search-input {
+  background-color: #0d1117;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: white;
+  flex: 1;
+}
+
+/* ---------------- 테이블 ---------------- */
+.table-wrapper {
+  background-color: #161b22;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.teacher-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.teacher-table th,
+.teacher-table td {
+  padding: 14px 16px;
+  text-align: center;
+}
+
+.teacher-table th {
+  background-color: #1f2937;
+  font-weight: bold;
+}
+
+.teacher-table tr:nth-child(even) {
+  background-color: #0d1117;
+}
+
+/* 버튼 */
+.btn-accept {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.btn-reject {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
